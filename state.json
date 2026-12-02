@@ -1,6 +1,6 @@
 {
-  "last_sent_sha256": "4323ea4dd404665d12bfbf238ec3e6750d6d0fbf6a564daac579108292684786",
-  "last_sent_date": "2026-10-31",
+  "last_sent_sha256": "d6ca78cd48b9dc988db5ffe38bfdb901aaf9203788c3054e8957aa6fc44bcf36",
+  "last_sent_date": "2026-12-02",
   "no_schedule_date": null,
-  "active_error": "Скачивание из Облака Mail завершилось с HTTP 404."
+  "active_error": null
 }
